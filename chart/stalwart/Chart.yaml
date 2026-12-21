@@ -3,7 +3,7 @@ name: stalwart
 description: Helm chart for Stalwart Mail Server 1.x
 type: application
 version: 0.5.0
-appVersion: "1.3.1"
+appVersion: "1.3.2"
 kubeVersion: ">= 1.26.0"
 home: https://github.com/itsh-cloud/stalwart-helm
 sources:
