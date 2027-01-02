@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- The default image is Stalwart 1.4.0 (`appVersion`). Default roles created by an
+  earlier version do not include the permissions for calendar links. To add them,
+  start the server once with `STALWART_UPDATE_ROLE_PERMISSIONS=true` in `env`, then
+  remove the variable.
+
 ## v0.5.0
 
 ### Breaking
